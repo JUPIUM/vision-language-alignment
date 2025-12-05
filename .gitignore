@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Model files and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+checkpoints/
+*.pth.tar
+
+# Data files
+*.txt
+*.csv
+*.json
+cache/
+
+# Results and visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+results/
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (exclude course materials)
+*.docx
+*.xlsx
+*.pdf
+*.pptx
+
+# Other
+*.ino
+*.zip
+*.tar.gz
+
